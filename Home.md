@@ -1,1 +1,1 @@
-Welcome to the ExerciciosAula10GCF wiki!
+Exercícios referentes à aula à distancia do dia 12/10/2018 da matéria de Gerência da Configuração do Curso de Engenharia de Software da Universidade do Estado de Santa Catarina (UDESC);
